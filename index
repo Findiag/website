@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BizVital | Structural Financial Diagnostics for India's Growth Promoters</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display for Editorial Headings, Inter for UI Systems -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons Vector Engine -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0A0B0D',
+                            card: '#121418',
+                            border: '#1F2229',
+                            accent: '#2563EB',
+                            success: '#10B981',
+                        }
+                    },
+                    animation: {
+                        'text-flip': 'flip-sequence 10s cubic-bezier(0.76, 0, 0.24, 1) infinite',
+                    },
+                    keyframes: {
+                        'flip-sequence': {
+                            '0%, 15%': { transform: 'translateY(0%)' },
+                            '20%, 35%': { transform: 'translateY(-20%)' },
+                            '40%, 55%': { transform: 'translateY(-40%)' },
+                            '60%, 75%': { transform: 'translateY(-60%)' },
+                            '80%, 95%': { transform: 'translateY(-80%)' },
+                            '100%': { transform: 'translateY(0%)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0A0B0D; color: #F3F4F6; }
+        .flip-wrapper { height: 1.2em; overflow: hidden; display: inline-block; vertical-align: bottom; position: relative; }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-accent selection:text-white">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 w-full border-b border-brand-border/60 bg-brand-dark/90 backdrop-blur-xl">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+            <div class="flex items-center space-x-3">
+                <span class="font-serif text-2xl font-bold tracking-tight text-white">BizVital</span>
+                <span class="rounded bg-brand-accent/10 px-2 py-0.5 text-[10px] font-semibold tracking-wider text-brand-accent uppercase">Early Access</span>
+            </div>
+            <div class="hidden space-x-8 text-xs font-medium tracking-wide text-gray-400 uppercase lg:flex">
+                <a href="#what-we-do" class="transition-colors hover:text-white">What We Do</a>
+                <a href="#how-it-works" class="transition-colors hover:text-white">How It Works</a>
+                <a href="#features" class="transition-colors hover:text-white">System Reports</a>
+                <a href="#faqs" class="transition-colors hover:text-white">Differentiators</a>
+                <a href="#pricing" class="transition-colors hover:text-white">Pricing</a>
+            </div>
+            <div>
+                <a href="#action-gate" class="inline-flex items-center justify-center rounded-lg bg-white px-4 py-2 text-xs font-bold tracking-wide uppercase text-brand-dark transition-all hover:bg-gray-200">
+                    Analyze Now
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION: REFINED EMPATHIC RE-FRAME & FLIPPING TEXT ANIMATION -->
+    <section id="what-we-do" class="relative flex min-h-[85vh] flex-col justify-center px-6 py-20 border-b border-brand-border/40">
+        <div class="mx-auto max-w-5xl">
+            <!-- Refined Note Backing Progressive Entrepreneurs -->
+            <div class="max-w-3xl mb-12">
+                <span class="text-xs font-bold tracking-widest text-brand-accent uppercase block mb-4">// Backing progressive-thinking entrepreneurs looking for modern solutions</span>
+                <h2 class="font-serif text-2xl md:text-3xl font-normal italic text-gray-400 leading-relaxed">
+                    “You know your business best — end to end.” We are here to fix structural performance blind spots together with your CA firm.
+                </h2>
+            </div>
+            
+            <!-- Ingestion Logic Headings with Continuous Flip Loop -->
+            <div class="border-t border-brand-border/60 pt-10">
+                <h1 class="font-serif text-4xl md:text-6xl font-normal text-white leading-[1.2] tracking-tight">
+                    Self-diagnose your company health in minutes.[cite: 3]<br/>
+                    Discover key growth opportunities within your 
+                    <span class="block sm:inline text-brand-accent font-sans font-bold">
+                        <span class="flip-wrapper">
+                            <span class="flex flex-col absolute top-0 left-0 animate-text-flip">
+                                <span class="leading-none text-brand-accent">Profit</span>[cite: 3]
+                                <span class="leading-none text-amber-500">Growth</span>[cite: 3]
+                                <span class="leading-none text-red-500">Operational</span>[cite: 3]
+                                <span class="leading-none text-emerald-500">Cash Strength</span>[cite: 3]
+                                <span class="leading-none text-brand-accent">Many More</span>[cite: 3]
+                            </span>
+                        </span>
+                    </span>
+                    metrics.
+                </h1>
+                <p class="mt-6 max-w-xl text-sm text-gray-400 font-light leading-relaxed">
+                    Our specialized pipeline decodes backward-looking statements to pinpoint systemic changes your financials are actively trying to surface.
+                </p>
+                <div class="mt-8">
+                    <a href="#action-gate" class="inline-flex items-center justify-center rounded-lg bg-brand-accent px-6 py-3 text-xs font-bold tracking-wider uppercase text-white transition-all hover:bg-blue-700 shadow-lg shadow-brand-accent/20">
+                        Start Free Self-Diagnostic
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: THE 3-STEP FLOW ARCHITECTURE -->
+    <section id="how-it-works" class="bg-white text-brand-dark px-6 py-24 border-b border-gray-200">
+        <div class="mx-auto max-w-7xl">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-bold tracking-widest text-brand-accent uppercase block mb-3">[ Execution Pipeline ]</span>
+                <h2 class="font-serif text-3xl font-normal tracking-tight text-brand-dark">How the Diagnostic Framework Operates</h2>
+            </div>
+
+            <div class="grid gap-8 md:grid-cols-3">
+                <!-- Step 1 -->
+                <div class="p-6 border border-gray-100 rounded-xl bg-gray-50/50">
+                    <div class="w-8 h-8 rounded-full bg-brand-accent/10 text-brand-accent flex items-center justify-center text-xs font-bold font-mono mb-4">01</div>
+                    <h3 class="text-base font-bold text-brand-dark mb-2">Upload Financials</h3>[cite: 3]
+                    <p class="text-gray-600 text-xs font-light leading-relaxed">Securely ingest your audited P&L statements and balance sheets. No complex setups or manual CSV preparation required.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="p-6 border border-gray-100 rounded-xl bg-gray-50/50">
+                    <div class="w-8 h-8 rounded-full bg-brand-accent/10 text-brand-accent flex items-center justify-center text-xs font-bold font-mono mb-4">02</div>
+                    <h3 class="text-base font-bold text-brand-dark mb-2">Map Operational Actions</h3>[cite: 3]
+                    <p class="text-gray-600 text-xs font-light leading-relaxed">Isolate vulnerabilities across your metrics. Instantly assign specific, clear actions directly to your target internal department heads.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="p-6 border border-gray-100 rounded-xl bg-gray-50/50">
+                    <div class="w-8 h-8 rounded-full bg-brand-accent/10 text-brand-accent flex items-center justify-center text-xs font-bold font-mono mb-4">03</div>
+                    <h3 class="text-base font-bold text-brand-dark mb-2">Grow Collectively</h3>[cite: 3]
+                    <p class="text-gray-600 text-xs font-light leading-relaxed">Download structured report briefs to drive collaborative strategy review windows with your CA firm, business coaches, or leadership teams.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: VISUAL SCREENSHOT PLACEHOLDERS -->
+    <section id="features" class="px-6 py-24 max-w-7xl mx-auto border-b border-brand-border/40">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-xs font-mono text-brand-accent uppercase tracking-widest block mb-3">// Interface Overview</span>
+            <h2 class="font-serif text-3xl font-normal text-white">Actionable Reporting Interfaces</h2>
+        </div>
+
+        <div class="grid gap-8 lg:grid-cols-3">
+            <!-- Feature Box 1: Profit Leaks -->
+            <div class="border border-brand-border bg-brand-card rounded-2xl overflow-hidden group hover:border-brand-accent/50 transition-all">
+                <div class="p-6">
+                    <h4 class="text-sm font-semibold text-white mb-1">Profit Leak Isolation Panel</h4>[cite: 3]
+                    <p class="text-xs text-gray-500 font-light">Highlights hidden cost variances and erosion trends across your operational cycles.</p>
+                </div>
+                <div class="bg-black/40 border-t border-brand-border p-6 font-mono text-[11px] text-gray-500 space-y-3">
+                    <div class="flex justify-between items-center border-b border-brand-border/40 pb-2"><span class="text-gray-400">Isolated Variances</span><span class="text-red-400 font-bold">-14.2%</span></div>
+                    <div class="w-full bg-brand-border h-1.5 rounded-full overflow-hidden"><div class="bg-red-500 h-full w-[70%]"></div></div>
+                    <div class="text-[10px] text-gray-600 font-sans italic mt-2">Target Variable: Overextended customer terms matched to Sales.</div>
+                </div>
+            </div>
+
+            <!-- Feature Box 2: Heat Maps -->
+            <div class="border border-brand-border bg-brand-card rounded-2xl overflow-hidden group hover:border-brand-accent/50 transition-all">
+                <div class="p-6">
+                    <h4 class="text-sm font-semibold text-white mb-1">Dynamic Structural Heat Map</h4>[cite: 3]
+                    <p class="text-xs text-gray-500 font-light">Categorizes organizational risk health levels using color-coded urgency parameters.</p>
+                </div>
+                <div class="bg-black/40 border-t border-brand-border p-6 grid grid-cols-3 gap-2 font-mono text-[10px] text-center">
+                    <div class="p-2 rounded bg-red-500/10 text-red-400 border border-red-500/20 font-bold">Cash Safety: CRITICAL</div>
+                    <div class="p-2 rounded bg-amber-500/10 text-amber-400 border border-amber-500/20 font-bold">Leverage: ALERT</div>
+                    <div class="p-2 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-bold">Retention: OPTIMAL</div>
+                </div>
+            </div>
+
+            <!-- Feature Box 3: Sample Screenshot Core -->
+            <div class="border border-brand-border bg-brand-card rounded-2xl overflow-hidden group hover:border-brand-accent/50 transition-all">
+                <div class="p-6">
+                    <h4 class="text-sm font-semibold text-white mb-1">Executive Diagnostic Summary</h4>[cite: 3]
+                    <p class="text-xs text-gray-500 font-light">Generates concise, plain-language business overviews ready to export directly to your CA.</p>
+                </div>
+                <div class="bg-black/40 border-t border-brand-border p-6 font-mono text-[11px] space-y-2 text-gray-400">
+                    <div class="text-brand-accent font-bold">[✓] SYSTEM BRIEF READY</div>
+                    <p class="text-[10px] text-gray-500 font-sans leading-relaxed">Analysis summarizes underlying data constraints to prepare for structural adjustments ahead of future tax cycles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: HARD-HITTING ADAPTIVE FAQS -->
+    <section id="faqs" class="px-6 py-24 bg-brand-card/20 border-b border-brand-border/40">
+        <div class="mx-auto max-w-4xl">
+            <div class="text-center mb-16">
+                <span class="text-xs font-mono text-brand-accent uppercase tracking-widest block mb-3">// The Core Difference</span>
+                <h2 class="font-serif text-3xl font-normal text-white">"I already use a paid version of Chat GPT / Claude / Gemini?"</h2>[cite: 3]
+                <p class="mt-3 text-xs text-gray-400 font-light">Yes, you are right – here are the top 3 Key differentiators which makes the response precise, custom built for your company and you can trust.</p>[cite: 3]
+            </div>
+
+            <div class="space-y-6">
+                <div class="border border-brand-border bg-brand-card p-6 rounded-xl">
+                    <h4 class="text-sm font-semibold text-white mb-2 flex items-center">
+                        <i data-lucide="cpu" class="w-4 h-4 text-brand-accent mr-3"></i> Deterministic Accounting Architecture
+                    </h4>[cite: 3]
+                    <p class="text-xs text-gray-400 font-light leading-relaxed pl-7">
+                        Standard consumer language utilities are text auto-completion systems. They often make calculation mistakes and struggle with complex double-entry accounting rules. BizVital processes balance metrics using fixed mathematical models to ensure error-free calculations.
+                    </p>
+                </div>
+
+                <div class="border border-brand-border bg-brand-card p-6 rounded-xl">
+                    <h4 class="text-sm font-semibold text-white mb-2 flex items-center">
+                        <i data-lucide="award" class="w-4 h-4 text-brand-accent mr-3"></i> Localized Financial Subject-Matter Expertise
+                    </h4>[cite: 3]
+                    <p class="text-xs text-gray-400 font-light leading-relaxed pl-7">
+                        Instead of generating generic advice summaries, our frameworks analyze metrics using structured industry benchmarks to build highly relevant, contextual diagnostic profiles.
+                    </p>
+                </div>
+
+                <div class="border border-brand-border bg-brand-card p-6 rounded-xl">
+                    <h4 class="text-sm font-semibold text-white mb-2 flex items-center">
+                        <i data-lucide="shield-check" class="w-4 h-4 text-brand-accent mr-3"></i> Private Data Models & Isolation (Trained over Immense Data)
+                    </h4>[cite: 3]
+                    <p class="text-xs text-gray-400 font-light leading-relaxed pl-7">
+                        Public conversational models store user data to train their future algorithms. BizVital operates on a strict zero-retention framework, deleting all processing memory instances the moment your dashboard calculation completes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: RESPONSIVE PRICING GRID SYSTEM -->
+    <section id="pricing" class="px-6 py-24 border-b border-brand-border/40">
+        <div class="mx-auto max-w-7xl">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-bold tracking-widest text-brand-accent uppercase block mb-3">[ Subscription Access ]</span>
+                <h2 class="font-serif text-3xl font-normal text-white">Transparent, Tiered Plans Built to Scale</h2>[cite: 3]
+                <div class="mt-4 inline-flex items-center space-x-2 bg-brand-card border border-brand-border px-3 py-1.5 rounded-full text-[11px] font-mono">
+                    <span class="text-gray-400">Monthly</span>
+                    <span class="w-8 h-4 rounded-full bg-brand-accent p-0.5 inline-block relative cursor-pointer"><span class="w-3 h-3 rounded-full bg-white block absolute right-0.5"></span></span>
+                    <span class="text-brand-success font-bold">Annual Save ~47% (求14,999/-)</span>[cite: 3]
+                </div>
+            </div>
+
+            <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4 items-stretch">
+                <!-- Starter Tier -->
+                <div class="border border-brand-border bg-brand-card rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between text-xs font-mono uppercase tracking-wider mb-4">
+                            <span class="text-gray-400 font-bold">Starter</span>[cite: 3]
+                            <span class="text-brand-accent font-bold">13 Growth Markers</span>
+                        </div>
+                        <div class="font-mono text-white mb-2"><span class="text-xl font-bold">₹502</span> <span class="text-gray-500 text-[10px]">/ Per Month</span></div>[cite: 3]
+                        <div class="bg-amber-500/10 border border-amber-500/20 text-[10px] text-amber-400 rounded p-2 mb-6 font-mono font-bold">⚡ ₹100 Wallet Credit Included</div>[cite: 3]
+                        
+                        <ul class="space-y-2 text-[11px] text-gray-400 font-light border-t border-brand-border/60 pt-4">
+                            <li class="flex items-start"><i data-lucide="check" class="w-3 h-3 text-brand-accent mr-2 mt-0.5"></i> Forensic Diagnostics (13 Markers)</li>
+                            <li class="flex items-start"><i data-lucide="check" class="w-3 h-3 text-brand-accent mr-2 mt-0.5"></i> Basic Operational Health Checks</li>
+                            <li class="flex items-start"><i data-lucide="check" class="w-3 h-3 text-brand-accent mr-2 mt-0.5"></i> Cross-Functional (1-3 Depts)</li>
+                        </ul>
+                    </div>
+                    <button class="mt-8 w-full bg-transparent border border-brand-border py-2 rounded-lg text-xs font-bold uppercase tracking-wider text-white hover:bg-brand-border">Start 14-Day Trial</button>[cite: 3]
+                </div>
+
+                <!-- Most Popular Tier -->
+                <div class="border-2 border-brand-accent bg-brand-card rounded-2xl p-6 flex flex-col justify-between relative shadow-xl shadow-brand-accent/5">
+                    <div class="absolute top-0 right-6 -translate-y-1/2 bg-brand-accent text-white font-mono text-[9px] uppercase tracking-widest px-2 py-0.5 rounded font-bold">★ Most Popular</div>
+                    <div>
+                        <div class="flex items-center justify-between text-xs font-mono uppercase tracking-wider mb-4">
+                            <span class="text-white font-bold">Premium</span>
+                            <span class="text-brand-accent font-bold">48 Markers</span>
+                        </div>
+                        <div class="font-mono text-white mb-2"><span class="text-2xl font-bold">₹1,305</span> <span class="text-gray-500 text-[10px]">/ Per Month</span></div>[cite: 3]
+                        <div class="bg-brand-accent/10 border border-brand-accent/20 text-[10px] text-brand-accent rounded p-2 mb-6 font-mono font-bold">⚡ ₹250 Wallet Credit Included</div>[cite: 3]
+                        
+                        <ul class="space-y-2 text-[11px] text-gray-300 font-light border-t border-brand-border/60 pt-4">
+                            <li class="flex items-start"><i data-lucide="check" class="w-3 h-3 text-brand-accent mr-2 mt-0.5"></i> Full Forensic Diagnostic Matrix</li>
+                            <li class="flex items-start"><i data-lucide="check" class="w-3 h-3 text-brand-accent mr-2 mt-0.5"></i> Profit Leakage & Liquidity Map</li>
+                            <li class="flex items-start"><i data-lucide="check" class="w-3 h-3 text-brand-accent mr-2 mt-0.5"></i> 1-6 Dynamic Department Assigns</li>
+                            <li class="flex items-start"><i data-lucide="check" class="w-3 h-3 text-brand-accent mr-2 mt-0.5"></i> Direct CA Summary Export</li>
+                        </ul>
+                    </div>
+                    <button class="mt-8 w-full bg-brand-accent py-2 rounded-lg text-xs font-bold uppercase tracking-wider text-white hover:bg-blue-700">Start 14-Day Trial</button>[cite: 3]
+                </div>
+
+                <!-- Expert Tier -->
+                <div class="border border-brand-border bg-brand-card rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between text-xs font-mono uppercase tracking-wider mb-4">
+                            <span class="text-gray-400 font-bold">Expert</span>
+                            <span class="text-brand-accent font-bold">All Departments</span>
+                        </div>
+                        <div class="font-mono text-white mb-2"><span class="text-xl font-bold">₹2,510</span> <span class="text-gray-500 text-[10px]">/ Per Month</span></div>[cite: 3]
+                        <div class="bg-emerald-500/10 border border-emerald-500/20 text-[10px] text-brand-success rounded p-2 mb-6 font-mono font-bold">⚡ ₹500 Wallet Credit + 50% Top-Up</div>[cite: 3]
+                        
+                        <ul class="space-y-2 text-[11px] text-gray-400 font-light border-t border-brand-border/60 pt-4">
+                            <li class="flex items-start"><i data-lucide="check" class="w-3 h-3 text-brand-accent mr-2 mt-0.5"></i> Complete 48+ Forensic Markers</li>
+                            <li class="flex items-start"><i data-lucide="check" class="w-3 h-3 text-brand-accent mr-2 mt-0.5"></i> Full Team Ingestion (1-12 Depts)</li>
+                            <li class="flex items-start"><i data-lucide="check" class="w-3 h-3 text-brand-accent mr-2 mt-0.5"></i> Custom Branding Enabled</li>
+                            <li class="flex items-start"><i data-lucide="check" class="w-3 h-3 text-brand-accent mr-2 mt-0.5"></i> Dedicated Account Architect</li>
+                        </ul>
+                    </div>
+                    <button class="mt-8 w-full bg-transparent border border-brand-border py-2 rounded-lg text-xs font-bold uppercase tracking-wider text-white hover:bg-brand-border">Contact Sales</button>[cite: 3]
+                </div>
+
+                <!-- Custom/Consulting Tier -->
+                <div class="border border-brand-border bg-brand-card/40 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-mono uppercase tracking-wider text-gray-500 mb-4">Enterprise</div>[cite: 3]
+                        <h3 class="font-serif text-lg text-white mb-2">Talk to us</h3>[cite: 3]
+                        <p class="text-[11px] text-gray-500 font-light leading-relaxed mb-4">Tailored metrics and setup options built specifically for your corporate operational requirements.</p>
+                        <div class="text-[10px] text-brand-accent font-mono font-bold mb-6">📂 Wallet Credits Negotiable</div>[cite: 3]
+                        
+                        <div class="text-[10px] uppercase font-mono tracking-wider text-gray-400 mb-2">Tailored Options:</div>
+                        <ul class="space-y-1.5 text-[10px] text-gray-500 font-light">
+                            <li>• Pick specific forensic modules</li>
+                            <li>• White-label report branding</li>
+                            <li>• Firm-wide portal distribution</li>
+                        </ul>
+                    </div>
+                    <button class="mt-8 w-full bg-white text-brand-dark py-2 rounded-lg text-xs font-bold uppercase tracking-wider hover:bg-gray-200">Get Custom Quote</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: CONVERSION AND INTAKE CONTROLS -->
+    <section id="action-gate" class="px-6 py-24 mx-auto max-w-7xl">
+        <div class="grid gap-12 lg:grid-cols-12 items-center">
+            <div class="lg:col-span-5">
+                <span class="text-xs font-mono text-brand-accent uppercase tracking-widest block mb-3">// Immediate Access</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-normal text-white tracking-tight leading-tight mb-4">
+                    Analyze your operational indicators today.
+                </h2>
+                <p class="text-xs text-gray-400 font-light leading-relaxed mb-6">
+                    Connect directly with our tech framework to test active metrics, run diagnostic checks, or review upcoming features with our engineering team.[cite: 3]
+                </p>
+                <div class="flex items-center space-x-3 text-sm font-semibold text-white bg-brand-card border border-brand-border p-4 rounded-xl max-w-xs">
+                    <i data-lucide="phone" class="w-4 h-4 text-brand-accent"></i>
+                    <span>Contact Us: 8951333334</span>[cite: 3]
+                </div>
+            </div>
+
+            <!-- Dynamic File Drop Area -->
+            <div class="lg:col-span-7 border-2 border-dashed border-brand-border bg-brand-card/50 rounded-2xl p-12 text-center flex flex-col items-center justify-center group hover:border-brand-accent/50 transition-all">
+                <div class="w-12 h-12 rounded-xl bg-brand-accent/10 flex items-center justify-center text-brand-accent mb-4 group-hover:scale-105 transition-transform">
+                    <i data-lucide="upload-cloud" class="w-6 h-6"></i>
+                </div>
+                <h4 class="text-sm font-semibold text-white mb-1">Upload Financials</h4>[cite: 3]
+                <p class="text-xs text-gray-500 font-light mb-6">Drop your standard balance parameters or audited financial files directly here.</p>
+                <button class="px-5 py-2.5 bg-brand-accent text-xs font-bold uppercase tracking-wider text-white rounded-lg hover:bg-blue-700 transition-all">
+                    Select Accounting Files
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER WITH INTEGRATED SOCIAL MEDIA PATHWAYS -->
+    <footer class="border-t border-brand-border/60 bg-black/80 px-6 py-12 text-xs text-gray-600">
+        <div class="mx-auto max-w-7xl flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="space-y-2 text-center md:text-left">
+                <p class="font-serif text-lg font-bold text-white tracking-tight">BizVital</p>
+                <p>&copy; 2026 BizVital Financial Infrastructure Engines. All analysis pipelines and system modeling algorithms fully protected.</p>
+            </div>
+            
+            <!-- Target Social Media Channels Included -->
+            <div class="flex space-x-4 text-gray-500">[cite: 3]
+                <a href="#" class="w-8 h-8 rounded bg-brand-card border border-brand-border flex items-center justify-center hover:text-white transition-colors"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+                <a href="#" class="w-8 h-8 rounded bg-brand-card border border-brand-border flex items-center justify-center hover:text-white transition-colors"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+                <a href="#" class="w-8 h-8 rounded bg-brand-card border border-brand-border flex items-center justify-center hover:text-white transition-colors"><i data-lucide="globe" class="w-4 h-4"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Run Vector Asset Initialization -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
